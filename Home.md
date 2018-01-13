@@ -15,4 +15,4 @@ it is an unification mod, aimed to standardize the output of the recipes through
 * CraftTweaker Support
 
 ### License
-UnIDict is licensed under [Mozilla Public License 2.0](https://github.com/WanionCane/UniDict/blob/1.12.2/LICENSE)
+UniDict is licensed under [Mozilla Public License 2.0](https://github.com/WanionCane/UniDict/blob/1.12.2/LICENSE)
