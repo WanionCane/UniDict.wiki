@@ -3,11 +3,11 @@ Some Integrations may not be present on all mod versions.
 
 ### Table of Content
 Minecraft versions that UniDict is compatible with:
-*  [1.7.10](./1.7.10)
-*  [1.10.2](./1.10.2)
-*  [1.11.2](./1.11.2)
-*  [1.12.1](./1.12.1)
-*  [1.12.2](./1.12.2)
+*  [1.7.10](#1710)
+*  [1.10.2](#1102)
+*  [1.11.2](#1112)
+*  [1.12.1](#1121)
+*  [1.12.2](#1122)
 
 ***
 
