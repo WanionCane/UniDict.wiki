@@ -1,5 +1,11 @@
-### Note
-Some Integrations may not be present on all mod versions.
+### What is an Integration?
+an integration basically means that UniDict is compatible with a mod.
+
+here we will be listing mods/machines that UniDict has integration with.
+
+**Note** some Integrations may not be present on all mod versions.
+
+***
 
 ### Table of Content
 Minecraft versions that UniDict is compatible with:
