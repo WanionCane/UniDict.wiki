@@ -11,7 +11,7 @@ Minecraft versions that UniDict is compatible with:
 
 ***
 
-###  [[1.7.10|1.7.10]]
+###  [[1.7.10|integrations#1710]]
 * AbyssalCraft (Transmutator)
 * Applied Energistics 2 (Grindstone)
 * Electrical Age (Macerator, Plate Machine)
@@ -30,7 +30,7 @@ Minecraft versions that UniDict is compatible with:
 * Thermal Expansion (Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Crafting Table, Furnace)
 
-### [[1.10.2|1.10.2]]
+### [[1.10.2|integrations#1102]]
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
@@ -52,7 +52,7 @@ Minecraft versions that UniDict is compatible with:
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting Table, Furnace)
 
-### [[1.11.2|1.11.2]]
+### [[1.11.2|integrations#1112]]
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Blood Magic (Alchemy Table)
@@ -65,7 +65,7 @@ Minecraft versions that UniDict is compatible with:
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting, Furnace)
 
-### [[1.12.1|1.12.1]]
+### [[1.12.1|integrations#1121]]
 * AbyssalCraft (Transmutator)
 * Embers (Stamper)
 * Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
@@ -75,7 +75,7 @@ Minecraft versions that UniDict is compatible with:
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Furnace)
 
-### [[1.12.2|1.12.2]]
+### [[1.12.2|integrations#1122]]
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
