@@ -1,0 +1,94 @@
+### Note
+Some Integrations may not be present on all mod versions.
+
+### Table of Content
+Minecraft versions that UniDict is compatible with:
+*  [1.7.10](./1.7.10)
+*  [1.10.2](./1.10.2)
+*  [1.11.2](./1.11.2)
+*  [1.12.1](./1.12.1)
+*  [1.12.2](./1.12.2)
+
+***
+
+###  [[1.7.10|1.7.10]]
+* AbyssalCraft (Transmutator)
+* Applied Energistics 2 (Grindstone)
+* Electrical Age (Macerator, Plate Machine)
+* Ender IO (Alloy Smelter, Sag Mill)
+* Flaxbeard's Steam Power (Crucible, Rock Crusher)
+* Forestry (Carpenter)
+* Foundry (Alloy Furnace, Casting, Metal Atomizer)
+* Hydraulicraft (Crusher, Washer)
+* Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
+* IC2 Classic (Macerator, Compressor)
+* Magneticraft (Crusher, Grinder, Sifter)
+* Mekanism (Crusher, Enrichment Chamber, Metallurgic Infuser)
+* NuclearCraft (Crusher, Electric Crusher)
+* Railcraft (Blast Furnace)
+* Thermal Expansion (Pulverizer, Redstone Furnace, Induction Smelter)
+* Vanilla (Crafting Table, Furnace)
+
+### [[1.10.2|1.10.2]]
+* AbyssalCraft (Transmutator)
+* Advanced Rocketry (All Machines)
+* Applied Energistics 2 (Grindstone)
+* Base Metals (Crack Hammer)
+* Blood Magic (Alchemy Table)
+* Calculator (Stone Separator, Algorithm Separator)
+* Chickens (Chickens)
+* Embers (Stamper)
+* Ender IO (Alloy Smelter, Sag Mill)
+* Forestry (Carpenter, Centrifuge)
+* Foundry (Alloy Furnace, Casting, Metal Atomizer)
+* Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
+* Mekanism (Crusher, Enrichment Chamber, Metallurgic Infuser)
+* Modular-Machines (All Machines)
+* Railcraft (Blast Furnace)
+* Refined Storage (Solderer)
+* TechReborn (All Machines)
+* Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
+* Vanilla (Crafting Table, Furnace)
+
+### [[1.11.2|1.11.2]]
+* AbyssalCraft (Transmutator)
+* Advanced Rocketry (All Machines)
+* Blood Magic (Alchemy Table)
+* Embers (Stamper)
+* Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
+* Mekanism (Crusher, Enrichment Chamber, Metallurgic Infuser)
+* Refined Storage (Solderer)
+* Tech Reborn (All Machines)
+* Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
+* Vanilla (Crafting, Furnace)
+
+### [[1.12.1|1.12.1]]
+* AbyssalCraft (Transmutator)
+* Embers (Stamper)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
+* Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press)
+* Mekanism (Crusher, Enrichment Chamber, Metallurgic Infuser)
+* TechReborn (All Machines)
+* Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter)
+* Vanilla (Furnace)
+
+### [[1.12.2|1.12.2]]
+* AbyssalCraft (Transmutator)
+* Advanced Rocketry (All Machines)
+* Applied Energistics 2 (Grindstone)
+* Base Metals (Crack Hammer)
+* Embers (Stamper)
+* Extreme Energy (High-Pressure Crusher, High-Pressure Assembler)
+* Forestry (Centrifuge)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace, Scrap Box, Block Cutting Machine)
+* Industrial Foregoing (Laser)
+* Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press, Alloy Kiln)
+* Kitsu's ForgeCraft (Anvil, Bloomery, Casting, Forge)
+* Magneticraft (Crushing Table, Sluice Box)
+* Mekanism (Crusher, Enrichment Chamber, Metallurgic Infuser)
+* TechReborn (All Machines)
+* Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter)
+* Vanilla (Crafting, Furnace)
