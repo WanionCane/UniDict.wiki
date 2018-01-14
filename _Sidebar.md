@@ -8,3 +8,8 @@
 *  [1.12.2](./integrations#1122)
 
 **[Modules](./modules)**
+* [What is a Module?](./modules#what-is-a-module)
+* [Which Modules are curently avaiable?](./modules#which-modules-are-curently-avaiable)
+* [Can I create my own module and distribute it?](./modules#can-i-create-my-own-module-and-distribute-it)
+* [How to create a UniDict Module?](./modules#how-to-create-a-unidict-module)
+* [If I create a module, Will UniDict help me to spread it??](./if-i-create-a-module-will-unidict-help-me-to-spread-it)
