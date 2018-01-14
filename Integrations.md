@@ -19,7 +19,7 @@ then, implement just the method `String call()`, the returned `String` is what w
 
 for several references, check `wanion.unidict.integration` or [click here](https://github.com/WanionCane/UniDict/tree/1.12.2/src/main/java/wanion/unidict/integration).
 
-### Minecraft versions that UniDict is compatible with
+### Minecraft versions that UniDict is compatiblE
 *  [1.7.10](#1710)
 *  [1.10.2](#1102)
 *  [1.11.2](#1112)
