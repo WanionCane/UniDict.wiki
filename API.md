@@ -28,6 +28,7 @@ then, with the instance, you can just call [`wanion.unidict.api.UniDictAPI.getRe
 it require some strings, these strings are the kinds that you want and them will act like a filter, like, you can pass it `"ore", "ingot"`, and it will return a List<Resource> that all Resources contains ores and ingots, so you don't have to check one by one if it really has the "kinds" that you want.
 
 **Note**  : to check all the avaiable kinds, enable "kindsDump" in `config/unidict/UniDict.cfg`.
+
 **Note2** : since the kinds are dynamically generated, the kinds list may vary depending on the mods that you have installed.
 
 ### Why UniDictAPI would be usefull in my mod?
