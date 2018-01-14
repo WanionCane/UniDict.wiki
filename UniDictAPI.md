@@ -31,7 +31,7 @@ it require some strings, these strings are the kinds that you want and them will
 
 **Note2** : since the kinds are dynamically generated, the kinds list may vary depending on the mods that you have installed.
 
-### Why UniDictAPI would be usefull in my mod?
+### Why UniDictAPI would be usefull to my mod?
 when we create a mod that adds processing, we have a few options in order to create our recipes:
 1. we **hardcode** the Recipes directly on the source code.
 2. we **create** our own Resource Gathering.
