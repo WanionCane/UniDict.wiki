@@ -5,7 +5,7 @@ here we will be listing mods/machines that UniDict has integration with.
 
 **Note** some Integrations may not be present on all UniDict versions.
 
-### Can I create my own Integration and can I distribute it?
+### Can I create my own Integration and distribute it?
 yes, you can.
 
 ### How to create an Integration?
