@@ -5,7 +5,17 @@ here we will be listing mods/machines that UniDict has integration with.
 
 **Note** some Integrations may not be present on all mod versions.
 
-***
+### Can I create my own Integration and can I distribute it?
+yes, you can.
+
+### How to create an Integration?
+first, you must use the following annotation on your class: `wanion.unidict.UniDict.Integration`
+
+and, you must extend `wanion.unidict.integration.AbstractIntegrationThread` and implement just the method `call()`.
+
+the returned `String` is what will shown in the log.
+
+for several references, check `wanion.unidict.integration` or [click here](https://github.com/WanionCane/UniDict/tree/1.12.2/src/main/java/wanion/unidict/integration).
 
 ### Table of Content
 Minecraft versions that UniDict is compatible with:
