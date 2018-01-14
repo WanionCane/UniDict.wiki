@@ -21,6 +21,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 
 ### Integrations per Minecraft Version
 *  [1.7.10](#1710)
+*  [1.9.4](#194)
 *  [1.10.2](#1102)
 *  [1.11.2](#1112)
 *  [1.12.1](#1121)
@@ -28,7 +29,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 
 ***
 
-###  1.7.10
+###  [1.7.10](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A4449)
 * AbyssalCraft (Transmutator)
 * Applied Energistics 2 (Grindstone)
 * Electrical Age (Macerator, Plate Machine)
@@ -47,7 +48,17 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Crafting Table, Furnace)
 
-### 1.10.2
+### [1.9.4](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A4449)
+* AbyssalCraft (Transmutator)
+* Base Metals (Crack Hammer)
+* Ender IO (Alloy Smelter, Sag Mill)
+* Foundry (Alloy Furnace, Casting, Metal Atomizer)
+* Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
+* TechReborn (All Machines)
+* Vanilla (Crafting Table, Furnace)
+
+
+### [1.10.2](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A6170)
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
@@ -69,7 +80,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting Table, Furnace)
 
-### 1.11.2
+### [1.11.2](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A6452)
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Blood Magic (Alchemy Table)
@@ -82,7 +93,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting, Furnace)
 
-### 1.12.1
+### [1.12.1](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A6711)
 * AbyssalCraft (Transmutator)
 * Embers (Stamper)
 * Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
@@ -92,7 +103,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Furnace)
 
-### 1.12.2
+### [1.12.2](https://minecraft.curseforge.com/projects/unidict/files?filter-game-version=2020709689%3A6756)
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
