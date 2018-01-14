@@ -4,12 +4,7 @@
 *  [What is an Integration?](./integrations#what-is-an-integration)
 *  [Can I create my own Integration and distribute it?](./integrations#can-i-create-my-own-integration-and-distribute-it)
 *  [How to create an Integration?](./integrations#how-to-create-an-integration)
-*  [1.7.10](./integrations#1710)
-*  [1.7.10](./integrations#1710)
-*  [1.10.2](./integrations#1102)
-*  [1.11.2](./integrations#1112)
-*  [1.12.1](./integrations#1121)
-*  [1.12.2](./integrations#1122)
+*  [Minecraft versions that UniDict is compatible with](./integrations#minecraft-versions-that-unidict-is-compatible-with)
 
 **[Modules](./modules)**
 * [What is a Module?](./modules#what-is-a-module)
