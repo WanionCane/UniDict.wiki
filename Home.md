@@ -1,5 +1,6 @@
 ## Welcome to UniDict Wiki!
 
+### What UniDict is?
 [UniDict](https://minecraft.curseforge.com/projects/unidict) is a [Minecraft](https://minecraft.net/) [Modification](https://en.wikipedia.org/wiki/Mod_(video_gaming)).
 
 When we play modded Minecraft, several mods based on their progression add Copper, Tin, Silver, Lead... But since a lot of mods add these common resources, we start to have a lot of equivalent items.
