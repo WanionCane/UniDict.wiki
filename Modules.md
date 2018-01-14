@@ -13,7 +13,7 @@ yes, you can!
 
 first, you must use the following annotation on your class: `wanion.unidict.UniDict.Module`
 
-and, you must extend `wanion.lib.module.AbstractModule` and implement a few methods.
+and, you must extend `wanion.lib.module.AbstractModule` and implement just one method `init()`
 
 for a reference, check `wanion.unidict.integration.IntegrationModule` or [click here](https://github.com/WanionCane/UniDict/blob/1.12.2/src/main/java/wanion/unidict/integration/IntegrationModule.java).
 
