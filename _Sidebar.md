@@ -16,3 +16,12 @@
 * [Can I create my own module and distribute it?](./modules#can-i-create-my-own-module-and-distribute-it)
 * [How to create a UniDict Module?](./modules#how-to-create-a-unidict-module)
 * [If I create a module, Will UniDict help me to spread it?](./modules#if-i-create-a-module-will-unidict-help-me-to-spread-it)
+
+**[API](./api)**
+* [What is UniDict API](./api#what-is-unidict-api)
+* [How to use UniDict API?](./api#how-to-use-unidict-api)
+* [How many files does UniDict API have?](./api#how-many-files-does-unidict-api-have)
+* [How to Blacklist an ItemStack?](./api#how-to-blacklist-an-itemstack)
+* [How does the Resource Gathering works?](./api#how-does-the-resource-gathering-works)
+* [How to Gather Resources?](./api#how-to-gather-resources)
+* [Why UniDictAPI would be usefull in my mod?](./api#why-unidictapi-would-be-usefull-in-my-mod)
