@@ -14,7 +14,7 @@ first, you must use the following annotation on your class: `wanion.unidict.UniD
 
 and, you must extend `wanion.lib.module.AbstractModule` and implement just one method `init()`
 
-for a reference, check `wanion.unidict.integration.IntegrationModule` or [click here](https://github.com/WanionCane/UniDict/blob/1.12.2/src/main/java/wanion/unidict/integration/IntegrationModule.java).
+for a reference, check [`wanion.unidict.integration.IntegrationModule`](https://github.com/WanionCane/UniDict/blob/1.12.2/src/main/java/wanion/unidict/integration/IntegrationModule.java).
 
 ### If I create a module, Will UniDict help me to spread it?
 
