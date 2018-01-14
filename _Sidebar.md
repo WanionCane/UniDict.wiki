@@ -2,7 +2,7 @@
 
 **[Integrations](./integrations)**
 *  [What is an Integration?](./integrations#what-is-an-integration)
-*  [Can I create my own Integration and distribute it?](./integrations#can-i-create-my-own-integration-and-can-i-distribute-it)
+*  [Can I create my own Integration and distribute it?](./integrations#can-i-create-my-own-integration-and-distribute-it)
 *  [How to create an Integration?](./integrations#how-to-create-an-integration)
 *  [1.7.10](./integrations#1710)
 *  [1.7.10](./integrations#1710)
