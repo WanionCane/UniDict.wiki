@@ -10,7 +10,7 @@ it is an unification mod, aimed to standardize the output of the recipes through
 
 ### Table of Content
 * [Integrations](./integrations)
-* Modules
+* [Modules](./Modules)
 * API
 * CraftTweaker Support
 
