@@ -28,7 +28,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 
 ***
 
-###  [[1.7.10|integrations#1710]]
+###  1.7.10
 * AbyssalCraft (Transmutator)
 * Applied Energistics 2 (Grindstone)
 * Electrical Age (Macerator, Plate Machine)
@@ -47,7 +47,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Crafting Table, Furnace)
 
-### [[1.10.2|integrations#1102]]
+### 1.10.2
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
@@ -69,7 +69,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting Table, Furnace)
 
-### [[1.11.2|integrations#1112]]
+### 1.11.2
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Blood Magic (Alchemy Table)
@@ -82,7 +82,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter).
 * Vanilla (Crafting, Furnace)
 
-### [[1.12.1|integrations#1121]]
+### 1.12.1
 * AbyssalCraft (Transmutator)
 * Embers (Stamper)
 * Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Blast Furnace)
@@ -92,7 +92,7 @@ for several references, check `wanion.unidict.integration` or [click here](https
 * Thermal Expansion (Compactor, Fractionating Still, Pulverizer, Redstone Furnace, Induction Smelter)
 * Vanilla (Furnace)
 
-### [[1.12.2|integrations#1122]]
+### 1.12.2
 * AbyssalCraft (Transmutator)
 * Advanced Rocketry (All Machines)
 * Applied Energistics 2 (Grindstone)
