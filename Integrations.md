@@ -17,7 +17,7 @@ then, on your constructor, you need the pass to the superclass the name of your 
 
 then, implement just the method `String call()`, the returned `String` is what will shown in the log.
 
-for several references, check `wanion.unidict.integration` or [click here](https://github.com/WanionCane/UniDict/tree/1.12.2/src/main/java/wanion/unidict/integration).
+for several references, check [`wanion.unidict.integration`](https://github.com/WanionCane/UniDict/tree/1.12.2/src/main/java/wanion/unidict/integration)
 
 ### Integrations per Minecraft Version
 *  [1.7.10](#1710)
