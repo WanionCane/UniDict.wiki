@@ -41,3 +41,8 @@ on the first case, we would have to hardcode absolutely all the Recipes, which c
 on the second case, it will take a lot of time...
 
 using **UniDictAPI**, you don't have to worry about these boring stuffs, so you can focus on what really matters, your mod.
+
+### Is there any usage example?
+take a look on [this](https://gist.github.com/WanionCane/ca394345182d13c1f3064573a1aa13c7)
+
+that's all, you just created recipes for some kind of ore doubling machine.
