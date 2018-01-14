@@ -24,4 +24,4 @@
 * [How to Blacklist an ItemStack?](./unidictapi#how-to-blacklist-an-itemstack)
 * [How does the Resource Gathering works?](./unidictapi#how-does-the-resource-gathering-works)
 * [How to Gather Resources?](./unidictapi#how-to-gather-resources)
-* [Why UniDictAPI would be usefull in my mod?](./unidictapi#why-unidictapi-would-be-usefull-in-my-mod)
+* [Why UniDictAPI would be usefull to my mod?](./unidictapi#why-unidictapi-would-be-usefull-to-my-mod)
