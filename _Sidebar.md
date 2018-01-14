@@ -17,7 +17,7 @@
 * [How to create a UniDict Module?](./modules#how-to-create-a-unidict-module)
 * [If I create a module, Will UniDict help me to spread it?](./modules#if-i-create-a-module-will-unidict-help-me-to-spread-it)
 
-**[API](./api)**
+**[UniDictAPI](./unidictapi)**
 * [What is UniDict API](./api#what-is-unidict-api)
 * [How to use UniDict API?](./api#how-to-use-unidict-api)
 * [How many files does UniDict API have?](./api#how-many-files-does-unidict-api-have)
