@@ -2,7 +2,7 @@
 a module, is, basically, several integrations packed together.
 
 ### Which Modules are curently avaiable?
-curently, there is just one:
+for now, there is just one:
 * [Integration Module](https://github.com/WanionCane/UniDict/wiki/integrations).
 
 ### Can I create my own module and distribute it?
