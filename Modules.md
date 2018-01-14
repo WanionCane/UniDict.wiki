@@ -6,8 +6,7 @@ curently, there is just one:
 * [Integration Module](https://github.com/WanionCane/UniDict/wiki/integrations).
 
 ### Can I create my own module and distribute it?
-
-yes, you can!
+yes, you can, and UniDict will load it.
 
 ### How to create a UniDict Module?
 
