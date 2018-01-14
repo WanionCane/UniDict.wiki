@@ -13,7 +13,7 @@ first, you must use the following annotation on your class: `wanion.unidict.UniD
 
 and, you must extend `wanion.unidict.integration.AbstractIntegrationThread`. 
 
-then, on your constructor, you need the pass to the superclass the name of your integration, per example `super("Example Integration");`
+then, on your constructor, you need the pass to the superclass the name of your integration: `super("Example Integration");`
 
 then, implement just the method `String call()`, the returned `String` is what will shown in the log.
 
