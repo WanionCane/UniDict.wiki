@@ -2,7 +2,14 @@
 
 UniDict is a Minecraft Modification.
 
-it is an unification mod, aimed to standardize the output of the recipes through several mods.
+When we play modded Minecraft, several mods based on their progression add Copper, Tin, Silver, Lead... But since a lot of mods add these common resources, we start to have a lot of equivalent items.
+
+This "issue" could be solved manually through CraftTweaker, but since there are a lot of machines and resources, it can quickly become boring, and CraftTweaker doesn't give the you the ability to modify everything.
+
+Would it not be easier do this automatically?
+This is what UniDict does, it standardizes the output of all recipes (that it has Integration with), not just for crafting table recipes, but for a lot of machines throughout several mods.
+
+even though it is being intended to unify metals, UniDict can unify almost anything such as gems or other resources like Sulfur, Salt, Coal and Obsidian dust, Redstone and Glowstone small dust... using the "S:customUnifiedResources" list in the UniDict config.
 
 ### Statistics
 
