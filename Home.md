@@ -17,7 +17,7 @@ This is what UniDict does, it standardizes the output of all recipes (that it ha
 ### Table of Content - Wiki
 * [Integrations](./integrations)
 * [Modules](./modules)
-* [UniDict](./unidictapi)
+* [UniDictAPI](./unidictapi)
 * CraftTweaker Support
 
 ### License
