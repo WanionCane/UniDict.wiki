@@ -11,9 +11,11 @@ yes, you can.
 ### How to create an Integration?
 first, you must use the following annotation on your class: `wanion.unidict.UniDict.Integration`
 
-and, you must extend `wanion.unidict.integration.AbstractIntegrationThread` and implement just the method `call()`.
+and, you must extend `wanion.unidict.integration.AbstractIntegrationThread`. 
 
-the returned `String` is what will shown in the log.
+then, on your constructor, you need the pass to the superclass the name of your integration, per example `super("Example Integration");`
+
+then, implement just the method `String call()`, the returned `String` is what will shown in the log.
 
 for several references, check `wanion.unidict.integration` or [click here](https://github.com/WanionCane/UniDict/tree/1.12.2/src/main/java/wanion/unidict/integration).
 
