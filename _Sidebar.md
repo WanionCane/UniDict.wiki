@@ -18,9 +18,9 @@
 * [If I create a module, Will UniDict help me to spread it?](./modules#if-i-create-a-module-will-unidict-help-me-to-spread-it)
 
 **[UniDictAPI](./unidictapi)**
-* [What is UniDict API](./unidictapi#what-is-unidict-api)
-* [How to use UniDict API?](./unidictapi#how-to-use-unidict-api)
-* [How many files does UniDict API have?](./unidictapi#how-many-files-does-unidict-api-have)
+* [What is UniDictAPI](./unidictapi#what-is-unidictapi)
+* [How to use UniDictAPI?](./unidictapi#how-to-use-unidictapi)
+* [How many files does UniDictAPI have?](./unidictapi#how-many-files-does-unidictapi-have)
 * [How to Blacklist an ItemStack?](./unidictapi#how-to-blacklist-an-itemstack)
 * [How does the Resource Gathering works?](./unidictapi#how-does-the-resource-gathering-works)
 * [How to Gather Resources?](./unidictapi#how-to-gather-resources)
