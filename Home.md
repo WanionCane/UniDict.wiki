@@ -10,10 +10,6 @@ This "issue" could be solved manually through CraftTweaker, but since there are 
 Would it not be easier do this automatically?
 This is what UniDict does, it standardizes the output of all recipes (that it has Integration with), not just for crafting table recipes, but for a lot of machines throughout several mods.
 
-### Statistics
-
-[![Curse Forge](http://cf.way2muchnoise.eu/full_244258_downloads.svg)](https://minecraft.curseforge.com/projects/unidict) [![Curse Forge](http://cf.way2muchnoise.eu/versions/244258.svg)](https://minecraft.curseforge.com/projects/unidict)
-
 ### Table of Content - Wiki
 * [Integrations](./integrations)
 * [Modules](./modules)
