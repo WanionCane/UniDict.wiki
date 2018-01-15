@@ -26,3 +26,8 @@
 * [How to Gather Resources?](./unidictapi#how-to-gather-resources)
 * [Why UniDictAPI would be usefull to my mod?](./unidictapi#why-unidictapi-would-be-usefull-to-my-mod)
 * [Is there any usage example?](./unidictapi#is-there-any-usage-example)
+
+**[CraftTweaker Support](./crafttweaker-support)**
+* [Why an unification mod needs CraftTweaker Support?](./crafttweaker-support#why-an-unification-mod-needs-crafttweaker-support)
+* [Recipe Templates](./crafttweaker-support#recipe-templates)
+* [Removal by Kind](./removal-by-kind)
