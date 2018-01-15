@@ -45,4 +45,4 @@ using **UniDictAPI**, you don't have to worry about these boring stuffs, so you 
 ### Is there any usage example?
 take a look on [this](https://gist.github.com/WanionCane/ca394345182d13c1f3064573a1aa13c7).
 
-that's all, within 6 source lines, you just created the recipes for some kind of ore doubling machine.
+that's all, within **7** source lines, you just created the recipes for some kind of ore doubling machine.
