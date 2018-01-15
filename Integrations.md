@@ -6,7 +6,7 @@ here we will be listing mods/machines that UniDict has integration with.
 **Note**: some Integrations may not be present on all UniDict versions.
 
 ### Can I create my own Integration and distribute it?
-yes, you can, and UniDict will load it.
+you can create it, but you can only distribute if it is part of a mod.
 
 ### How to create an Integration?
 first, you must use the following annotation on your class: `wanion.unidict.UniDict.Integration`
