@@ -43,6 +43,27 @@ on the second case, it will take a lot of time...
 using **UniDictAPI**, you don't have to worry about these boring stuffs, so you can focus on what really matters, your mod.
 
 ### Is there any usage example?
-take a look on [this](https://gist.github.com/WanionCane/ca394345182d13c1f3064573a1aa13c7).
+yeah, see:
+
+    // first we get the Instance of UniDictAPI.
+    UniDictAPI uniDictAPI = UniDict.getAPI();
+    
+    // getting the actual kind id isn't required, but it is a good practice, the methods accepts strings without any issues.
+    int ore = Resource.getKindFromName("ore");
+    int dust = Resource.getKindFromName("dust");
+    
+    // we are getting the resources that contains ore, and dust.
+    // the getResources method acts as a filter, so we don't need to null-check the resources later.
+    // note: there is no limit here, so we could add way more than just ore, and dust.
+    List<Resource> oresAndIngots = uniDictAPI.getResources(ore, dust);
+    
+    // let's consider this map our recipes.
+    Map<ItemStack, ItemStack> recipes = new HashMap<>();
+    
+    // now we are going to loop though the Resource List, in order to create our recipes.
+    // the parameter of getMainEntry is the desired StackSize
+    // there is also the possibility to pass an ItemStack to it, it will use the StakSize of the given ItemStack.
+    for (Resource resource : oresAndIngots)
+        recipes.put(resource.getChild(ore).getMainEntry(), resource.getChild(dust).getMainEntry(2));
 
 that's all, within **7** source lines, you just created the recipes for some kind of ore doubling machine.
