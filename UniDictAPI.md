@@ -66,4 +66,6 @@ yeah, see:
     for (Resource resource : oresAndIngots)
         recipes.put(resource.getChild(ore).getMainEntry(), resource.getChild(dust).getMainEntry(2));
 
+or, if you prefer, checkout [this gist](https://gist.github.com/WanionCane/ca394345182d13c1f3064573a1aa13c7)
+
 that's all, within **7** source lines, you just created the recipes for some kind of ore doubling machine.
