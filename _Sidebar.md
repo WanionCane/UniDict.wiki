@@ -1,6 +1,5 @@
 **[Home](./)**
 * [What UniDict is?](./#what-unidict-is)
-* [Statistics](./#statistics)
 * [Table of Content - Wiki](./#table-of-content---wiki)
 * [Licence](./#license)
 
