@@ -36,7 +36,7 @@ when we create a mod that adds processing, we have a few options in order to cre
 1. we **hardcode** the Recipes directly on the source code.
 2. we **create** our own Resource Gathering.
 
-on the first case, we would have to hardcode absolutely all the Recipes, which can quickly become boring
+on the first case, we would have to hardcode absolutely all the Recipes, which can quickly become boring.
 
 on the second case, it will take a lot of time...
 
