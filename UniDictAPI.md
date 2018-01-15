@@ -1,7 +1,7 @@
 ### What is UniDictAPI
 our API has some usefull features, like, the possibility to Blacklist ItemStacks directly from other mods.
 
-also, it has a Resource Gathering API, our CraftTweaker support only exists because of UniDictAPI.
+also, it has a Resource Gathering API, our [CraftTweaker Support](https://github.com/WanionCane/UniDict/wiki/crafttweaker-support) only exists because of UniDictAPI.
 
 ### How to use UniDictAPI?
 in order to use it, you must download our -dev.jar, it is avaiable for almost all UniDict versions.
