@@ -30,4 +30,4 @@
 **[CraftTweaker Support](./crafttweaker-support)**
 * [Why an unification mod needs CraftTweaker Support?](./crafttweaker-support#why-an-unification-mod-needs-crafttweaker-support)
 * [Recipe Templates](./crafttweaker-support#recipe-templates)
-* [Removal by Kind](./removal-by-kind)
+* [Removal by Kind](./crafttweaker-support#removal-by-kind)
