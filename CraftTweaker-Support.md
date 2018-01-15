@@ -1,7 +1,7 @@
 ### Why an unification mod needs CraftTweaker Support?
-UniDictAPI wasn't been being used till now, so;
+UniDictAPI wasn't been being used till now;
 
-we created this as a demonstration of the _power_ of our [API](https://github.com/WanionCane/UniDict/wiki/unidictapi).
+so, we created this as a demonstration of the _power_ of our [API](https://github.com/WanionCane/UniDict/wiki/unidictapi).
 
 ### Recipe Templates
 it can be used to create _pattern_ recipes, basically, it will create recipes for all the resources that contains **all** the given kinds, using the given shape.
