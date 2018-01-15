@@ -1,13 +1,13 @@
-### What is UniDict API
+### What is UniDictAPI
 our API has some usefull features, like, the possibility to Blacklist ItemStacks directly from other mods.
 
-also, it has a Resource Gathering API, our CraftTweaker support only exists because of UniDict API.
+also, it has a Resource Gathering API, our CraftTweaker support only exists because of UniDictAPI.
 
-### How to use UniDict API?
+### How to use UniDictAPI?
 in order to use it, you must download our -dev.jar, it is avaiable for almost all UniDict versions.
 after, you must include it on your project as a dependency.
 
-### How many files does UniDict API have?
+### How many files does UniDictAPI have?
 for now, just one.
 
 ### How to Blacklist an ItemStack?
@@ -17,7 +17,7 @@ there is an static method on our API, [`addItemStackToBlackList(ItemStack)`](htt
 UniDict is an unification mod, in order to it to work, it needed to gather Resouces, though, a lot of these Resources were unused, then we decided to move it to our API, in order to this gathering be somehow usefull.
 
 ### How to Gather Resources?
-UniDict API Resource Gathering may be a bit memory-heavy, so, please do not create a static final reference to it, otherwise we may endup having a [memory leak](https://en.wikipedia.org/wiki/Memory_leak).
+UniDictAPI Resource Gathering may be a bit memory-heavy, so, please do not create a static final reference to it, otherwise we may endup having a [memory leak](https://en.wikipedia.org/wiki/Memory_leak).
 
 In order to use it, you first need to get the it's instance, by calling [`wanion.unidict.UniDict.getAPI()`](https://github.com/WanionCane/UniDict/blob/1.12.2/src/main/java/wanion/unidict/UniDict.java#L71)
 
