@@ -19,6 +19,7 @@ This is what UniDict does, it standardizes the output of all recipes (that it ha
 * [Modules](./modules)
 * [UniDictAPI](./unidictapi)
 * [CraftTweaker Support](./crafttweaker-support)
+* [F.A.Q.](./f.a.q.)
 
 ### License
 UniDict is licensed under [Mozilla Public License 2.0](https://github.com/WanionCane/UniDict/blob/1.12.2/LICENSE)
