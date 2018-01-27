@@ -4,7 +4,7 @@ UniDict is an unification mod.
 
 even though the goal of the mod is unification, it has some usefull things inside it that aren't exactly related to unification, like, a general propose [Resource Gathering API](./unidictapi#how-does-the-resource-gathering-works), this allowed to add several usefull commands to [CraftTweaker](./crafttweaker-support). also, you can use it on your own mods.
 
-### I need this on the Mod on the Client or in the Server?
+### I need this Mod on the Client or in the Server?
 
 on both, and the unidict.cfg must have the same config values on both.
 
