@@ -31,3 +31,10 @@
 * [Why an unification mod needs CraftTweaker Support?](./crafttweaker-support#why-an-unification-mod-needs-crafttweaker-support)
 * [Recipe Templates](./crafttweaker-support#recipe-templates)
 * [Removal by Kind](./crafttweaker-support#removal-by-kind)
+
+**[F.A.Q.](./f.a.q.)**
+* [What exactly is UniDict?](./unidictapi#what-is-unidictapi)
+* [I need this Mod on the Client or in the Server?](./f.a.q.#i-need-this-on-the-mod-on-the-client-or-in-the-server)
+* [How UniDict works?](./f.a.q.#how-unidict-works)
+* [Why UniDict doesn't subscribe OreRegisterEvent?](./f.a.q.#why-unidict-doesnt-subscribe-oreregisterevent)
+* [NEI/JEI Cycling Inputs](./f.a.q.#wheniam-looking-at-the-recipes-through-neijei-it-cycles-between-all-the-possible-replacements-fora-given-input-and-since-they-do-not-have-recipes-i-need-to-wait-until-the-main-one-shows-up-before-im-able-to-see-the-recipes-of-it-is-there-a-way-to-solve-this)
