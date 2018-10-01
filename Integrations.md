@@ -115,6 +115,7 @@ for several references, check [`wanion.unidict.integration`](https://github.com/
 * Forestry (Centrifuge)
 * Gadgetry Core (Alloy Furnace)
 * Gadgetry Machines (Grinder)
+* IC2 Classic (Compressor, Extractor, Macerator, SawMill, Recycler, Scrap Box)
 * Industrial Craft 2 (Macerator, Thermal Centrifuge, Compressor, Extractor, Blast Furnace, Scrap Box, Block Cutting Machine)
 * Industrial Foregoing (Laser)
 * Immersive Engineering (Arc Furnace, Blast Furnace, Crusher, Metal Press, Alloy Kiln)
