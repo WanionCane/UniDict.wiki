@@ -109,6 +109,7 @@ for several references, check [`wanion.unidict.integration`](https://github.com/
 * Applied Energistics 2 (Grindstone)
 * Base Metals (Crack Hammer)
 * Blood Magic (Alchemy Table)
+* Chickens (Chickens)
 * Embers (Stamper)
 * Ender IO (Alloy Smelter, SAG Mill)
 * Extreme Energy (High-Pressure Crusher, High-Pressure Assembler)
