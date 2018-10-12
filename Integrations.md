@@ -114,6 +114,7 @@ for several references, check [`wanion.unidict.integration`](https://github.com/
 * Ender IO (Alloy Smelter, SAG Mill)
 * Extreme Energy (High-Pressure Crusher, High-Pressure Assembler)
 * Forestry (Centrifuge)
+* Foundry (Alloy Furnace, Casting, Metal Atomizer)
 * Gadgetry Core (Alloy Furnace)
 * Gadgetry Machines (Grinder)
 * IC2 Classic (Compressor, Extractor, Macerator, SawMill, Recycler, Scrap Box)
