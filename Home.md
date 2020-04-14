@@ -1,5 +1,11 @@
 ## Welcome to UniDict Wiki!
 
+### Check out [Apex Hosting](http://billing.apexminecrafthosting.com/aff.php?aff=1961)!
+
+They have stable, lag-free servers, which is super important to everyone who wants to have an amazing multiplayer experience!
+
+[![Apex Hosting](https://apexminecrafthosting.com/download/apex-twitch-panel.png)](http://billing.apexminecrafthosting.com/aff.php?aff=1961)
+
 ### What UniDict is?
 [UniDict](https://minecraft.curseforge.com/projects/unidict) is an unification [Mod](https://en.wikipedia.org/wiki/Mod_(video_gaming)).
 
