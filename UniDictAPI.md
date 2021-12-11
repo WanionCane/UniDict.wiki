@@ -55,15 +55,15 @@ yeah, see:
     // we are getting the resources that contains ore, and dust.
     // the getResources method acts as a filter, so we don't need to null-check the resources later.
     // note: there is no limit here, so we could add way more than just ore, and dust.
-    List<Resource> oresAndIngots = uniDictAPI.getResources(ore, dust);
+    List<Resource> oresAndDusts = uniDictAPI.getResources(ore, dust);
     
     // let's consider this map our recipes.
     Map<ItemStack, ItemStack> recipes = new HashMap<>();
     
     // now we are going to loop though the Resource List, in order to create our recipes.
     // the parameter of getMainEntry is the desired StackSize
-    // there is also the possibility to pass an ItemStack to it, it will use the StakSize of the given ItemStack.
-    for (Resource resource : oresAndIngots)
+    // there is also the possibility to pass an ItemStack to it, it will use the StackSize of the given ItemStack.
+    for (Resource resource : oresAndDusts)
         recipes.put(resource.getChild(ore).getMainEntry(), resource.getChild(dust).getMainEntry(2));
 
 or, if you prefer, checkout [this gist](https://gist.github.com/WanionCane/ca394345182d13c1f3064573a1aa13c7)
